@@ -19,6 +19,10 @@ Topaz is a Redis-style key-value server built from scratch in C. It listens on a
 
 It was built as a learning project to show how sockets, hash tables, multiple clients, and file persistence fit together.
 
+## Access it through
+
+ https://darsh-sudo-cloud.github.io/topazkey/
+ 
 ## Features
 
 - **Key-value commands:** `SET`, `GET`, `DEL`, `EXISTS`
