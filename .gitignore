@@ -1,0 +1,4 @@
+kv_store
+data.aof
+__pycache__/
+*.o
