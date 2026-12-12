@@ -21,8 +21,12 @@ It was built as a learning project to show how sockets, hash tables, multiple cl
 
 ## Access it through
 
- https://darsh-sudo-cloud.github.io/topazkey/
- 
+Run the server and the website on your own machine, then open:
+
+    http://127.0.0.1:8080
+
+See [Quick start](#quick-start) for the commands.
+
 ## Features
 
 - **Key-value commands:** `SET`, `GET`, `DEL`, `EXISTS`
